@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path=".env" />
+    <File Path=".env.example" />
+    <File Path=".gitignore" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
+    <File Path="SchoolApp/Web9MvcModelFirstPro.slnx" />
+  </Folder>
+  <Project Path="SchoolApp.Tests/SchoolApp.Tests.csproj" Id="10ef7097-db16-4fdf-9432-263bc552a48b" />
+  <Project Path="SchoolApp/SchoolApp.csproj" />
+</Solution>
